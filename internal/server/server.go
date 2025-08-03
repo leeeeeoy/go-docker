@@ -45,6 +45,7 @@ func (s *Server) setupRoutes() {
 	userHandler := handler.NewUserHandler(userService)
 
 	s.echo.POST("/users", userHandler.CreateUser)
+	s.echo.GET("/users/:id", userHandler.GetUser)
 }
 
 // Run initializes the server and starts it.
