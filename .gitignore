@@ -22,3 +22,5 @@ vendor/
 go-docker
 
 .env
+
+tmp/
